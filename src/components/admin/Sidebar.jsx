@@ -6,8 +6,10 @@ export default function Sidebar() {
 
   const menuItems = [
     { path: '/admin', icon: 'bi-speedometer2', label: '儀表板', end: true },
-    { path: '/admin/users', icon: 'bi-people', label: '會員管理' },
-    { path: '/admin/settings', icon: 'bi-gear', label: '系統設定' },
+    { path: '/admin/bookings', icon: 'bi-calendar-check', label: '預約管理' },
+    { path: '/admin/therapists', icon: 'bi-person-badge', label: '師傅管理' },
+    { path: '/admin/services', icon: 'bi-list-stars', label: '服務管理' },
+    { path: '/admin/timeslots', icon: 'bi-clock', label: '時段管理' },
   ];
 
   return (
@@ -18,9 +20,10 @@ export default function Sidebar() {
       {/* Logo */}
       <div className="p-3 border-bottom border-secondary">
         <h4 className="m-0">
-          <i className="bi bi-grid-fill me-2"></i>
-          管理後台
+          <i className="bi bi-flower1 me-2"></i>
+          舒活按摩
         </h4>
+        <small className="text-muted">管理後台</small>
       </div>
 
       {/* 導覽選單 */}

@@ -1,18 +1,21 @@
 import { Outlet } from 'react-router-dom';
-import Sidebar from '../components/admin/Sidebar';
+import { Container } from 'react-bootstrap';
+import AdminSidebar from '../components/admin/AdminSidebar';
 import AdminHeader from '../components/admin/AdminHeader';
 
 export default function AdminLayout() {
   return (
     <div className="d-flex" style={{ minHeight: '100vh' }}>
       {/* 左側選單 */}
-      <Sidebar />
+      <AdminSidebar />
 
       {/* 右側內容區 */}
-      <div className="flex-grow-1 d-flex flex-column">
+      <div className="flex-grow-1 d-flex flex-column bg-light">
         <AdminHeader />
-        <main className="p-4 bg-light flex-grow-1">
-          <Outlet />
+        <main className="p-4 flex-grow-1">
+          <Container fluid>
+            <Outlet />
+          </Container>
         </main>
       </div>
     </div>

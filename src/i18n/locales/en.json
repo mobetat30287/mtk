@@ -1,0 +1,247 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "filter": "Filter",
+    "back": "Back",
+    "next": "Next",
+    "prev": "Previous",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "close": "Close",
+    "yes": "Yes",
+    "no": "No",
+    "or": "or",
+    "and": "and",
+    "chars": "characters",
+    "minutes": "minutes",
+    "hours": "hours",
+    "days": "days",
+    "noData": "No data available",
+    "error": "Error",
+    "success": "Success",
+    "warning": "Warning",
+    "info": "Info"
+  },
+  "nav": {
+    "home": "Home",
+    "pricing": "Pricing",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "dashboard": "Dashboard",
+    "projects": "My Projects",
+    "brands": "Brand Management",
+    "create": "Create Ad",
+    "history": "History",
+    "favorites": "Favorites",
+    "settings": "Settings"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "name": "Name",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "loginSuccess": "Login successful",
+    "registerSuccess": "Registration successful",
+    "logoutSuccess": "Logged out",
+    "loginError": "Login failed, please check your credentials",
+    "registerError": "Registration failed, please try again",
+    "emailRequired": "Please enter your email",
+    "passwordRequired": "Please enter your password",
+    "passwordMismatch": "Passwords do not match",
+    "invalidEmail": "Please enter a valid email"
+  },
+  "landing": {
+    "hero": {
+      "title": "AI-Powered Ad Creative Platform",
+      "subtitle": "Generate professional ad copy, images, and videos with one click. Supports all major ad platforms.",
+      "cta": "Get Started Free",
+      "secondaryCta": "View Pricing"
+    },
+    "features": {
+      "title": "Why Choose Us",
+      "ai": {
+        "title": "AI-Powered Generation",
+        "desc": "Leverage advanced AI to quickly generate high-quality ad copy and creatives"
+      },
+      "platforms": {
+        "title": "All Platforms Supported",
+        "desc": "Support for Meta, Google, LINE, TikTok and other major ad platform specifications"
+      },
+      "chat": {
+        "title": "Conversational Editing",
+        "desc": "Refine your content through chat interface until you're satisfied"
+      },
+      "brand": {
+        "title": "Brand Consistency",
+        "desc": "Auto-search brand info to ensure ad creatives match your brand voice"
+      }
+    },
+    "industries": {
+      "title": "Serving All Industries",
+      "subtitle": "Whatever your industry, we can help you create professional ad creatives"
+    },
+    "cta": {
+      "title": "Ready to Get Started?",
+      "subtitle": "Sign up now and experience AI ad creative generation for free",
+      "button": "Sign Up Free"
+    }
+  },
+  "pricing": {
+    "title": "Pricing",
+    "subtitle": "Choose the plan that fits your needs",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "credits": "Credits",
+    "perMonth": "/month",
+    "perYear": "/year",
+    "popular": "Most Popular",
+    "features": "Features",
+    "choosePlan": "Choose Plan",
+    "currentPlan": "Current Plan",
+    "free": "Free",
+    "unlimited": "Unlimited"
+  },
+  "dashboard": {
+    "welcome": "Welcome back",
+    "overview": "Overview",
+    "recentProjects": "Recent Projects",
+    "quickActions": "Quick Actions",
+    "usage": "Usage Statistics",
+    "textGenerated": "Text Generated",
+    "imagesGenerated": "Images Generated",
+    "videosGenerated": "Videos Generated",
+    "creditsRemaining": "Credits Remaining",
+    "createNew": "Create New Ad",
+    "viewAll": "View All"
+  },
+  "create": {
+    "title": "Create Ad Creative",
+    "steps": {
+      "brand": "Select Brand",
+      "platform": "Select Platform",
+      "audience": "Target Audience",
+      "objective": "Ad Objective",
+      "generate": "Generate"
+    },
+    "selectBrand": "Select Brand",
+    "selectPlatform": "Select Ad Platform",
+    "selectFormat": "Select Ad Format",
+    "selectAudience": "Select Target Audience",
+    "selectObjective": "Select Ad Objective",
+    "createBrand": "Create New Brand",
+    "createAudience": "Create New Audience",
+    "headline": "Headline",
+    "body": "Body",
+    "cta": "Call to Action",
+    "generating": "Generating...",
+    "generateText": "Generate Copy",
+    "generateImage": "Generate Image",
+    "generateVideo": "Generate Video",
+    "regenerate": "Regenerate",
+    "objectives": {
+      "awareness": "Brand Awareness",
+      "traffic": "Website Traffic",
+      "conversion": "Conversions",
+      "engagement": "Engagement"
+    }
+  },
+  "brand": {
+    "title": "Brand Management",
+    "create": "Create Brand",
+    "edit": "Edit Brand",
+    "companyName": "Company/Brand Name",
+    "website": "Website",
+    "logo": "Brand Logo",
+    "industry": "Industry",
+    "description": "Brand Description",
+    "brandVoice": "Brand Voice",
+    "keywords": "Keywords",
+    "colors": "Brand Colors",
+    "socialLinks": "Social Links",
+    "searchBrand": "Search Brand Info",
+    "autoFill": "Auto Fill",
+    "setDefault": "Set as Default"
+  },
+  "audience": {
+    "title": "Target Audience",
+    "create": "Create Audience",
+    "edit": "Edit Audience",
+    "name": "Audience Name",
+    "ageRange": "Age Range",
+    "gender": "Gender",
+    "genderAll": "All",
+    "genderMale": "Male",
+    "genderFemale": "Female",
+    "locations": "Locations",
+    "interests": "Interests",
+    "behaviors": "Behaviors",
+    "painPoints": "Pain Points"
+  },
+  "project": {
+    "title": "Project",
+    "create": "Create Project",
+    "edit": "Edit Project",
+    "name": "Project Name",
+    "status": {
+      "draft": "Draft",
+      "generating": "Generating",
+      "completed": "Completed",
+      "archived": "Archived"
+    },
+    "viewDetails": "View Details",
+    "download": "Download",
+    "share": "Share",
+    "archive": "Archive",
+    "delete": "Delete"
+  },
+  "chat": {
+    "title": "AI Chat Editing",
+    "placeholder": "Enter your modification request...",
+    "send": "Send",
+    "suggestions": {
+      "shorter": "Make it shorter",
+      "formal": "Make it more formal",
+      "casual": "Make it more casual",
+      "stronger": "Strengthen the CTA"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "profile": "Profile",
+    "subscription": "Subscription",
+    "billing": "Billing",
+    "apiKeys": "API Settings",
+    "language": "Language",
+    "notifications": "Notifications"
+  },
+  "admin": {
+    "dashboard": "Admin Dashboard",
+    "users": "User Management",
+    "plans": "Plan Management",
+    "industries": "Industry Management",
+    "platforms": "Platform Management",
+    "formats": "Format Management",
+    "apiConfigs": "API Settings",
+    "analytics": "Analytics",
+    "settings": "System Settings"
+  },
+  "footer": {
+    "about": "About Us",
+    "contact": "Contact",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy",
+    "copyright": "© 2024 AdCreator. All rights reserved."
+  }
+}

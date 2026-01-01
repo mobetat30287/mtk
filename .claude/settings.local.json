@@ -6,7 +6,17 @@
       "Bash(npm install)",
       "Bash(git init:*)",
       "Bash(git add:*)",
-      "Bash(git commit:*)"
+      "Bash(git commit:*)",
+      "Bash(git remote add:*)",
+      "Bash(git push:*)",
+      "Bash(git remote set-url:*)",
+      "Bash(gh auth status:*)",
+      "Bash(node scripts/seed-data.js:*)",
+      "Bash(node scripts/setup-collections.js:*)",
+      "Bash(tree:*)",
+      "Bash(node scripts/setup-ad-platform.js:*)",
+      "Bash(node scripts/setup-ad-platform-2.js:*)",
+      "Bash(curl:*)"
     ]
   }
 }
